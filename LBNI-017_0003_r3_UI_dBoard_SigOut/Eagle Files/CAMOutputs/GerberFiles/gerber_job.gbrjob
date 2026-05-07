@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2022-03-03T12:07:20Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.5.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.54,
+        "LayerNumber": 4,
+        "Name": {
+            "ProjectId": "daughterboard_signalOut_r3"
+        },
+        "Owner": "mustafa kangul <mustafa.kangul@epfl.ch>",
+        "Size": {
+            "X": 75,
+            "Y": 57
+        }
+    }
+}

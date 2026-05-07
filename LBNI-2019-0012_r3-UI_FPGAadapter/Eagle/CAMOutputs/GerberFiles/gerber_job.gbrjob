@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2022-03-03T12:33:31Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.5.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.54,
+        "LayerNumber": 4,
+        "Name": {
+            "ProjectId": "LBNI-2019-0012_r3-UI_FPGAadapter"
+        },
+        "Owner": "mustafa kangul <mustafa.kangul@epfl.ch>",
+        "Size": {
+            "X": 153.4,
+            "Y": 162.56
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2022-03-03T11:57:26Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.5.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.536,
+        "LayerNumber": 4,
+        "Name": {
+            "ProjectId": "017_0001_r3_UI_motherBoard"
+        },
+        "Owner": "mustafa kangul <mustafa.kangul@epfl.ch>",
+        "Size": {
+            "X": 293,
+            "Y": 180
+        }
+    }
+}

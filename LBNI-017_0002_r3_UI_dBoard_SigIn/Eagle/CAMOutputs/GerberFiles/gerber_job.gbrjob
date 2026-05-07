@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2022-03-03T10:25:59Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.5.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.54,
+        "LayerNumber": 4,
+        "Name": {
+            "ProjectId": "017_0002_r3_UI_dBoard_SigIn"
+        },
+        "Owner": "mustafa kangul <mustafa.kangul@epfl.ch>",
+        "Size": {
+            "X": 75,
+            "Y": 110.2
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2022-03-03T12:13:15Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.5.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "017_0004_r3_UI_multimodeAdapter"
+        },
+        "Owner": "mustafa kangul <mustafa.kangul@epfl.ch>",
+        "Size": {
+            "X": 160,
+            "Y": 104
+        }
+    }
+}

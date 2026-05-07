@@ -1,0 +1,24 @@
+# 'EAGLE Version 9.5.2 Copyright (c) 1988-2019 Autodesk, Inc.;
+
+SET UNDO_LOG OFF;
+# Migrate parts to 'C:/Users/kanguel/switchdrive/LBNI_Share/PCBs/017_0002_r0_UI_dBoard_SigIn/Schematic and Layout/017_0002_r0_UI_dBoard_SigIn.lbr'
+USE -*;
+USE 'C:/Users/kanguel/switchdrive/LBNI_Share/PCBs/017_0002_r0_UI_dBoard_SigIn/Schematic and Layout/017_0002_r0_UI_dBoard_SigIn.lbr';
+#
+# SHEET 1 - MIGRATE PARTS
+#
+EDIT .s1
+REPLACE U$1 UNIVERSAL_INTERCONNECT_0533092070;
+REPLACE X5 CON-3M_2520-5;
+#
+# SHEET 2 - MIGRATE PARTS
+#
+EDIT .s2
+REPLACE X1 ADC_ST-SMB-V;
+REPLACE X2 ADC_ST-SMB-V;
+REPLACE X3 ADC_ST-SMB-V;
+REPLACE X4 ADC_ST-SMB-V;
+EDIT .s1
+SET UNDO_LOG ON;
+# Put all libraries back into use
+USE *;
